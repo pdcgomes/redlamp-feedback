@@ -1,0 +1,1182 @@
+{
+  "activity" : [
+    {
+      "count" : 1,
+      "kind" : "system",
+      "text" : "Redlamp started",
+      "time" : "2026-12-10T02:00:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "The folder holds 608 photos",
+      "time" : "2026-12-10T02:00:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo A: JPG, Canon EOS 6D, 5472 × 3648, unedited, in 0.4 s",
+      "time" : "2026-12-10T02:00:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 18%",
+      "time" : "2026-12-10T02:00:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 100%",
+      "time" : "2026-12-10T02:00:53Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo B: CR2, Canon EOS 6D, 5496 × 3670, unedited, in 0.7 s",
+      "time" : "2026-12-10T02:00:58Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 32%",
+      "time" : "2026-12-10T02:00:58Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-10T02:00:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo C: CR2, Canon EOS 6D, 5496 × 3670, unedited, in 0.0 s",
+      "time" : "2026-12-10T02:00:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-10T02:00:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo D: CR2, Canon EOS 6D, 5496 × 3670, unedited, in 0.2 s",
+      "time" : "2026-12-10T02:00:59Z"
+    },
+    {
+      "count" : 410,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-10T02:00:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "system",
+      "text" : "Memory pressure: warning",
+      "time" : "2026-12-10T02:01:34Z"
+    },
+    {
+      "count" : 90,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-10T02:01:34Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo E: CR2, Canon EOS 6D, 5496 × 3670, unedited, in 0.1 s",
+      "time" : "2026-12-10T02:01:42Z"
+    },
+    {
+      "count" : 2,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-10T02:01:42Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo F: CR2, Canon EOS 6D, 5496 × 3670, unedited, in 0.4 s",
+      "time" : "2026-12-10T02:01:43Z"
+    },
+    {
+      "count" : 21,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-10T02:01:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo G: PNG, Canon EOS 6D, 3670 × 5496, unedited, in 0.7 s",
+      "time" : "2026-12-10T02:01:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 21%",
+      "time" : "2026-12-10T02:01:45Z"
+    },
+    {
+      "count" : 4,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-10T02:01:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo H: PNG, Canon EOS 6D, 3670 × 5496, unedited, in 0.0 s",
+      "time" : "2026-12-10T02:01:46Z"
+    }
+  ],
+  "area" : "performance.crash",
+  "captured" : "2026-12-10T02:02:10Z",
+  "format" : "app.redlamp.feedback-diagnostics",
+  "formatVersion" : 1,
+  "incident" : {
+    "binaries" : [
+      {
+        "base" : 4362190848,
+        "inApp" : true,
+        "name" : "Redlamp",
+        "uuid" : "F78B09B9-1BFA-3340-8171-3CF688CC7A2E"
+      },
+      {
+        "base" : 4362616832,
+        "inApp" : true,
+        "name" : "RedlampAutomation",
+        "uuid" : "4DAFA84B-A368-3D28-9E00-0877607E8A45"
+      },
+      {
+        "base" : 4364550144,
+        "inApp" : true,
+        "name" : "RedlampBench",
+        "uuid" : "2A8B1560-D6D5-3F6D-805B-06CB3D826C98"
+      },
+      {
+        "base" : 4362911744,
+        "inApp" : true,
+        "name" : "RedlampCanvas",
+        "uuid" : "52F09488-6582-38F4-9D20-61779F6A14E4"
+      },
+      {
+        "base" : 4363583488,
+        "inApp" : true,
+        "name" : "RedlampDesign",
+        "uuid" : "CA253C1F-8034-356F-9ABE-9AAF9A09265C"
+      },
+      {
+        "base" : 4368744448,
+        "inApp" : true,
+        "name" : "RedlampDocument",
+        "uuid" : "7EC6BF6A-8BD2-3154-AAD5-3AE7B2C78F2F"
+      },
+      {
+        "base" : 4372742144,
+        "inApp" : true,
+        "name" : "RedlampEngine",
+        "uuid" : "9E367C22-B54C-36E0-8CD2-BD7B647088FC"
+      },
+      {
+        "base" : 4366630912,
+        "inApp" : true,
+        "name" : "RedlampEngineAPI",
+        "uuid" : "81B015B3-B100-3610-9F76-F2ADFA6B3CEB"
+      },
+      {
+        "base" : 4365320192,
+        "inApp" : true,
+        "name" : "RedlampGenerative",
+        "uuid" : "F9C4BD13-140F-3043-A93F-4D19D1896802"
+      },
+      {
+        "base" : 4387307520,
+        "inApp" : true,
+        "name" : "RedlampLibrary",
+        "uuid" : "EFAD8DD1-5DA5-3A18-A81A-0053CD969E8D"
+      },
+      {
+        "base" : 4376969216,
+        "inApp" : true,
+        "name" : "RedlampRecipes",
+        "uuid" : "58B7FC62-D756-3A5A-B44E-11EABD69071C"
+      },
+      {
+        "base" : 4379475968,
+        "inApp" : true,
+        "name" : "RedlampServices",
+        "uuid" : "0C308D06-3600-3373-992D-DB05BE63CE52"
+      },
+      {
+        "base" : 4417257472,
+        "inApp" : true,
+        "name" : "RedlampUI",
+        "uuid" : "D003B265-7C45-31FF-BA6D-EA9E3925DAD1"
+      },
+      {
+        "base" : 4366057472,
+        "inApp" : true,
+        "name" : "Sparkle",
+        "uuid" : "8F0BCB17-939E-3264-BC61-6FCFE31C57A5"
+      },
+      {
+        "base" : 4374544384,
+        "inApp" : true,
+        "name" : "RedlampMasking",
+        "uuid" : "72817882-8119-3640-B084-01558B50A82C"
+      },
+      {
+        "base" : 4362780672,
+        "inApp" : true,
+        "name" : "RedlampColor",
+        "uuid" : "15C56CD5-7735-3D3E-BF99-23BBF3155D6A"
+      },
+      {
+        "base" : 4363304960,
+        "inApp" : true,
+        "name" : "RedlampKernels",
+        "uuid" : "B3E703AE-AA5D-3AC3-8E32-AB2E48CE3F07"
+      },
+      {
+        "base" : 4381163520,
+        "inApp" : true,
+        "name" : "MLX",
+        "uuid" : "1A72E53C-8888-3ADD-A0CD-38E47A9611ED"
+      },
+      {
+        "base" : 4434362368,
+        "inApp" : true,
+        "name" : "Cmlx",
+        "uuid" : "710C5B6B-C9C8-3359-A3DA-78067A0C4C97"
+      },
+      {
+        "base" : 4362682368,
+        "inApp" : true,
+        "name" : "cLogSupport",
+        "uuid" : "EA99E02E-C867-345E-B45F-056C1D21D63F"
+      },
+      {
+        "base" : 4404625408,
+        "inApp" : false,
+        "name" : "AGXMetalG16G_B0",
+        "uuid" : "9B0A2398-8610-35D6-B7F3-B76933F2AAF4"
+      },
+      {
+        "base" : 4417028096,
+        "inApp" : false,
+        "name" : "libobjc-trampolines.dylib",
+        "uuid" : "690EDFF1-56BE-3018-BEC2-9F63287CEB2D"
+      },
+      {
+        "base" : 6547648512,
+        "inApp" : false,
+        "name" : "libsystem_kernel.dylib",
+        "uuid" : "C6A4A4CB-92E6-3BAF-AAE0-E8306259209A"
+      },
+      {
+        "base" : 6548189184,
+        "inApp" : false,
+        "name" : "CoreFoundation",
+        "uuid" : "9B672762-7B1F-30BC-96DE-F176B372D66D"
+      },
+      {
+        "base" : 6763847680,
+        "inApp" : false,
+        "name" : "HIToolbox",
+        "uuid" : "38408482-CE3B-359E-9465-7FEB4BB79B54"
+      },
+      {
+        "base" : 6619992064,
+        "inApp" : false,
+        "name" : "AppKit",
+        "uuid" : "B6B4BDAD-6428-3E64-8747-275700109B46"
+      },
+      {
+        "base" : 7441604608,
+        "inApp" : false,
+        "name" : "SwiftUI",
+        "uuid" : "53E79875-60E4-3B8D-BA48-02F6A4CBC429"
+      },
+      {
+        "base" : 6543818752,
+        "inApp" : false,
+        "name" : "dyld",
+        "uuid" : "74E52480-C2BD-3C8D-812D-95FE2B74A096"
+      },
+      {
+        "base" : 0,
+        "inApp" : false,
+        "name" : "???",
+        "uuid" : "00000000-0000-0000-0000-000000000000"
+      },
+      {
+        "base" : 6547902464,
+        "inApp" : false,
+        "name" : "libsystem_pthread.dylib",
+        "uuid" : "A373F0B0-9880-326A-88B4-DD8BE4E33072"
+      },
+      {
+        "base" : 6573809664,
+        "inApp" : false,
+        "name" : "Foundation",
+        "uuid" : "91DACE39-FA28-3191-818D-1FCC6A0E615A"
+      },
+      {
+        "base" : 6618570752,
+        "inApp" : false,
+        "name" : "IOKit",
+        "uuid" : "12372585-DF92-33EF-B632-714FAA13260A"
+      },
+      {
+        "base" : 7175626752,
+        "inApp" : false,
+        "name" : "IOGPU",
+        "uuid" : "9235E8EC-599D-386F-8A8A-6B6A92D33369"
+      },
+      {
+        "base" : 6874361856,
+        "inApp" : false,
+        "name" : "libswiftCore.dylib",
+        "uuid" : "83794FB3-DE9B-3D23-AB5E-2C1D5D30F134"
+      },
+      {
+        "base" : 10934185984,
+        "inApp" : false,
+        "name" : "libswift_Concurrency.dylib",
+        "uuid" : "8E168857-47F4-349F-A718-A18DB144FCB0"
+      },
+      {
+        "base" : 6652141568,
+        "inApp" : false,
+        "name" : "CFNetwork",
+        "uuid" : "4A3B95C5-AA2E-338C-9398-56895AF82D97"
+      },
+      {
+        "base" : 6546104320,
+        "inApp" : false,
+        "name" : "libdispatch.dylib",
+        "uuid" : "B2000CD5-F580-314A-A141-E036719D854E"
+      },
+      {
+        "base" : 6546411520,
+        "inApp" : false,
+        "name" : "libsystem_c.dylib",
+        "uuid" : "D77CEB62-AFF6-3CEC-BA9B-4F057FBE2EB5"
+      },
+      {
+        "base" : 6756024320,
+        "inApp" : false,
+        "name" : "Metal",
+        "uuid" : "493E76D9-74D4-333B-A3B2-E5F9BC86429D"
+      }
+    ],
+    "endedSession" : false,
+    "exception" : "EXC_CRASH (SIGABRT)",
+    "id" : "82F4C7A5-2DC5-4816-A6BB-D4B128C41374",
+    "kind" : "crash",
+    "pid" : 33916,
+    "reasons" : [
+      "SIGNAL: Abort trap: 6"
+    ],
+    "sources" : [
+      "crashReport"
+    ],
+    "threads" : [
+      {
+        "crashed" : false,
+        "frames" : [
+          {
+            "binary" : 22,
+            "offset" : 3124,
+            "symbol" : "mach_msg2_trap"
+          },
+          {
+            "binary" : 22,
+            "offset" : 79268,
+            "symbol" : "mach_msg2_internal"
+          },
+          {
+            "binary" : 22,
+            "offset" : 39360,
+            "symbol" : "mach_msg_overwrite"
+          },
+          {
+            "binary" : 22,
+            "offset" : 4032,
+            "symbol" : "mach_msg"
+          },
+          {
+            "binary" : 23,
+            "offset" : 516360,
+            "symbol" : "__CFRunLoopServiceMachPort"
+          },
+          {
+            "binary" : 23,
+            "offset" : 510452,
+            "symbol" : "__CFRunLoopRun"
+          },
+          {
+            "binary" : 23,
+            "offset" : 1372772,
+            "symbol" : "_CFRunLoopRunSpecificWithOptions"
+          },
+          {
+            "binary" : 24,
+            "offset" : 775520,
+            "symbol" : "RunCurrentEventLoopInMode"
+          },
+          {
+            "binary" : 24,
+            "offset" : 788668,
+            "symbol" : "ReceiveNextEventCommon"
+          },
+          {
+            "binary" : 24,
+            "offset" : 2400588,
+            "symbol" : "_BlockUntilNextEventMatchingListInMode"
+          },
+          {
+            "binary" : 25,
+            "offset" : 7230416,
+            "symbol" : "_DPSBlockUntilNextEventMatchingListInMode"
+          },
+          {
+            "binary" : 25,
+            "offset" : 233604,
+            "symbol" : "_DPSNextEvent"
+          },
+          {
+            "binary" : 25,
+            "offset" : 12380524,
+            "symbol" : "-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]"
+          },
+          {
+            "binary" : 25,
+            "offset" : 12379768,
+            "symbol" : "-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]"
+          },
+          {
+            "binary" : 25,
+            "offset" : 180540,
+            "symbol" : "-[NSApplication run]"
+          },
+          {
+            "binary" : 25,
+            "offset" : 18352,
+            "symbol" : "NSApplicationMain"
+          },
+          {
+            "binary" : 26,
+            "offset" : 1096440,
+            "symbol" : "specialized runApp(_:)"
+          },
+          {
+            "binary" : 26,
+            "offset" : 5007576,
+            "symbol" : "runApp<A>(_:)"
+          },
+          {
+            "binary" : 26,
+            "offset" : 7939960,
+            "symbol" : "static App.main()"
+          },
+          {
+            "binary" : 0,
+            "offset" : 7040,
+            "symbol" : "main"
+          },
+          {
+            "binary" : 27,
+            "offset" : 132324,
+            "symbol" : "start"
+          }
+        ],
+        "queue" : "com.apple.main-thread"
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+          {
+            "binary" : 22,
+            "offset" : 3124,
+            "symbol" : "mach_msg2_trap"
+          },
+          {
+            "binary" : 22,
+            "offset" : 79268,
+            "symbol" : "mach_msg2_internal"
+          },
+          {
+            "binary" : 22,
+            "offset" : 39360,
+            "symbol" : "mach_msg_overwrite"
+          },
+          {
+            "binary" : 22,
+            "offset" : 4032,
+            "symbol" : "mach_msg"
+          },
+          {
+            "binary" : 23,
+            "offset" : 516360,
+            "symbol" : "__CFRunLoopServiceMachPort"
+          },
+          {
+            "binary" : 23,
+            "offset" : 510452,
+            "symbol" : "__CFRunLoopRun"
+          },
+          {
+            "binary" : 23,
+            "offset" : 1372772,
+            "symbol" : "_CFRunLoopRunSpecificWithOptions"
+          },
+          {
+            "binary" : 25,
+            "offset" : 1420460,
+            "symbol" : "_NSEventThread"
+          },
+          {
+            "binary" : 29,
+            "offset" : 27736,
+            "symbol" : "_pthread_start"
+          },
+          {
+            "binary" : 29,
+            "offset" : 7196,
+            "symbol" : "thread_start"
+          }
+        ],
+        "name" : "com.apple.NSEventThread"
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+          {
+            "binary" : 22,
+            "offset" : 3124,
+            "symbol" : "mach_msg2_trap"
+          },
+          {
+            "binary" : 22,
+            "offset" : 79268,
+            "symbol" : "mach_msg2_internal"
+          },
+          {
+            "binary" : 22,
+            "offset" : 39360,
+            "symbol" : "mach_msg_overwrite"
+          },
+          {
+            "binary" : 22,
+            "offset" : 4032,
+            "symbol" : "mach_msg"
+          },
+          {
+            "binary" : 23,
+            "offset" : 516360,
+            "symbol" : "__CFRunLoopServiceMachPort"
+          },
+          {
+            "binary" : 23,
+            "offset" : 510452,
+            "symbol" : "__CFRunLoopRun"
+          },
+          {
+            "binary" : 23,
+            "offset" : 1372772,
+            "symbol" : "_CFRunLoopRunSpecificWithOptions"
+          },
+          {
+            "binary" : 30,
+            "offset" : 367668,
+            "symbol" : "-[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+          },
+          {
+            "binary" : 3,
+            "offset" : 82248
+          },
+          {
+            "binary" : 3,
+            "offset" : 85048
+          },
+          {
+            "binary" : 30,
+            "offset" : 342908,
+            "symbol" : "__NSThread__start__"
+          },
+          {
+            "binary" : 29,
+            "offset" : 27736,
+            "symbol" : "_pthread_start"
+          },
+          {
+            "binary" : 29,
+            "offset" : 7196,
+            "symbol" : "thread_start"
+          }
+        ],
+        "name" : "Redlamp canvas"
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+          {
+            "binary" : 31,
+            "offset" : 125664,
+            "symbol" : "iokit_user_client_trap"
+          },
+          {
+            "binary" : 32,
+            "offset" : 123452,
+            "symbol" : "ioGPUResourceFinalize"
+          },
+          {
+            "binary" : 23,
+            "offset" : 1380216,
+            "symbol" : "_CFRelease"
+          },
+          {
+            "binary" : 32,
+            "offset" : 93828,
+            "symbol" : "-[IOGPUMetalResource dealloc]"
+          },
+          {
+            "binary" : 32,
+            "offset" : 100636,
+            "symbol" : "-[IOGPUMetalTexture dealloc]"
+          },
+          {
+            "binary" : 20,
+            "offset" : 8399472,
+            "symbol" : "-[AGXTexture dealloc]"
+          },
+          {
+            "binary" : 20,
+            "offset" : 8260388,
+            "symbol" : "-[AGXG16GFamilyTexture dealloc]"
+          },
+          {
+            "binary" : 6,
+            "offset" : 552980
+          },
+          {
+            "binary" : 6,
+            "offset" : 553352
+          },
+          {
+            "binary" : 33,
+            "offset" : 48776,
+            "symbol" : "_swift_release_dealloc"
+          },
+          {
+            "binary" : 33,
+            "offset" : 454208,
+            "symbol" : "bool swift::RefCounts<swift::RefCountBitsT<(swift::RefCountInlinedness)1>>::doDecrementSlow<(swift::PerformDeinit)1>(swift::RefCountBitsT<(swift::RefCountInlinedness)1>, unsigned int)"
+          },
+          {
+            "binary" : 6,
+            "offset" : 1359460
+          },
+          {
+            "binary" : 6,
+            "offset" : 1368452
+          },
+          {
+            "binary" : 6,
+            "offset" : 1368988
+          },
+          {
+            "binary" : 6,
+            "offset" : 725265
+          },
+          {
+            "binary" : 6,
+            "offset" : 932401
+          },
+          {
+            "binary" : 6,
+            "offset" : 725265
+          },
+          {
+            "binary" : 34,
+            "offset" : 52933,
+            "symbol" : "completeTaskWithClosure(swift::AsyncContext*, swift::SwiftError*)"
+          }
+        ],
+        "queue" : "com.apple.root.user-initiated-qos.cooperative"
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+          {
+            "binary" : 22,
+            "offset" : 3124,
+            "symbol" : "mach_msg2_trap"
+          },
+          {
+            "binary" : 22,
+            "offset" : 79268,
+            "symbol" : "mach_msg2_internal"
+          },
+          {
+            "binary" : 22,
+            "offset" : 39360,
+            "symbol" : "mach_msg_overwrite"
+          },
+          {
+            "binary" : 22,
+            "offset" : 4032,
+            "symbol" : "mach_msg"
+          },
+          {
+            "binary" : 23,
+            "offset" : 516360,
+            "symbol" : "__CFRunLoopServiceMachPort"
+          },
+          {
+            "binary" : 23,
+            "offset" : 510452,
+            "symbol" : "__CFRunLoopRun"
+          },
+          {
+            "binary" : 23,
+            "offset" : 1372772,
+            "symbol" : "_CFRunLoopRunSpecificWithOptions"
+          },
+          {
+            "binary" : 30,
+            "offset" : 367668,
+            "symbol" : "-[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+          },
+          {
+            "binary" : 3,
+            "offset" : 82248
+          },
+          {
+            "binary" : 3,
+            "offset" : 85048
+          },
+          {
+            "binary" : 30,
+            "offset" : 342908,
+            "symbol" : "__NSThread__start__"
+          },
+          {
+            "binary" : 29,
+            "offset" : 27736,
+            "symbol" : "_pthread_start"
+          },
+          {
+            "binary" : 29,
+            "offset" : 7196,
+            "symbol" : "thread_start"
+          }
+        ],
+        "name" : "Redlamp canvas"
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+          {
+            "binary" : 22,
+            "offset" : 3124,
+            "symbol" : "mach_msg2_trap"
+          },
+          {
+            "binary" : 22,
+            "offset" : 79268,
+            "symbol" : "mach_msg2_internal"
+          },
+          {
+            "binary" : 22,
+            "offset" : 39360,
+            "symbol" : "mach_msg_overwrite"
+          },
+          {
+            "binary" : 22,
+            "offset" : 4032,
+            "symbol" : "mach_msg"
+          },
+          {
+            "binary" : 23,
+            "offset" : 516360,
+            "symbol" : "__CFRunLoopServiceMachPort"
+          },
+          {
+            "binary" : 23,
+            "offset" : 510452,
+            "symbol" : "__CFRunLoopRun"
+          },
+          {
+            "binary" : 23,
+            "offset" : 1372772,
+            "symbol" : "_CFRunLoopRunSpecificWithOptions"
+          },
+          {
+            "binary" : 35,
+            "offset" : 2384700,
+            "symbol" : "+[__CFN_CoreSchedulingSetRunnable _run:]"
+          },
+          {
+            "binary" : 30,
+            "offset" : 342908,
+            "symbol" : "__NSThread__start__"
+          },
+          {
+            "binary" : 29,
+            "offset" : 27736,
+            "symbol" : "_pthread_start"
+          },
+          {
+            "binary" : 29,
+            "offset" : 7196,
+            "symbol" : "thread_start"
+          }
+        ],
+        "name" : "com.apple.NSURLConnectionLoader"
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+          {
+            "binary" : 22,
+            "offset" : 6680,
+            "symbol" : "__mmap"
+          },
+          {
+            "binary" : 22,
+            "offset" : 6588,
+            "symbol" : "mmap"
+          },
+          {
+            "binary" : 30,
+            "offset" : 4011820,
+            "symbol" : "readBytesFromFile(path:reportProgress:maxLength:options:attributesToRead:attributes:)"
+          },
+          {
+            "binary" : 30,
+            "offset" : 4004144,
+            "symbol" : "readDataFromFile(path:reportProgress:maxLength:options:)"
+          },
+          {
+            "binary" : 30,
+            "offset" : 3964728,
+            "symbol" : "specialized Data.init(contentsOf:options:)"
+          },
+          {
+            "binary" : 30,
+            "offset" : 3877468,
+            "symbol" : "Data.init(contentsOf:options:)"
+          },
+          {
+            "binary" : 11,
+            "offset" : 266092
+          },
+          {
+            "binary" : 11,
+            "offset" : 280520
+          },
+          {
+            "binary" : 6,
+            "offset" : 1355952
+          },
+          {
+            "binary" : 6,
+            "offset" : 414548
+          },
+          {
+            "binary" : 6,
+            "offset" : 1066880
+          },
+          {
+            "binary" : 36,
+            "offset" : 6696,
+            "symbol" : "_dispatch_call_block_and_release"
+          },
+          {
+            "binary" : 36,
+            "offset" : 111792,
+            "symbol" : "_dispatch_client_callout"
+          },
+          {
+            "binary" : 36,
+            "offset" : 232812,
+            "symbol" : "<deduplicated_symbol>"
+          },
+          {
+            "binary" : 36,
+            "offset" : 80604,
+            "symbol" : "_dispatch_root_queue_drain"
+          },
+          {
+            "binary" : 36,
+            "offset" : 82208,
+            "symbol" : "_dispatch_worker_thread2"
+          },
+          {
+            "binary" : 29,
+            "offset" : 11908,
+            "symbol" : "_pthread_wqthread"
+          },
+          {
+            "binary" : 29,
+            "offset" : 7184,
+            "symbol" : "start_wqthread"
+          }
+        ],
+        "queue" : "com.apple.root.user-initiated-qos"
+      },
+      {
+        "crashed" : true,
+        "frames" : [
+          {
+            "binary" : 22,
+            "offset" : 38376,
+            "symbol" : "__pthread_kill"
+          },
+          {
+            "binary" : 29,
+            "offset" : 26840,
+            "symbol" : "pthread_kill"
+          },
+          {
+            "binary" : 37,
+            "offset" : 493944,
+            "symbol" : "abort"
+          },
+          {
+            "binary" : 37,
+            "offset" : 490452,
+            "symbol" : "__assert_rtn"
+          },
+          {
+            "binary" : 38,
+            "offset" : 1977276,
+            "symbol" : "MTLReportFailure.cold.1"
+          },
+          {
+            "binary" : 38,
+            "offset" : 1744468,
+            "symbol" : "MTLReportFailure"
+          },
+          {
+            "binary" : 38,
+            "offset" : 1700636,
+            "symbol" : "_MTLMessageContextEndNewNSErrorOrAbort(_MTLMessageContext*, bool, NSString*, unsigned long)"
+          },
+          {
+            "binary" : 38,
+            "offset" : 81416,
+            "symbol" : "-[MTLTextureDescriptorInternal validateWithDevice:]"
+          },
+          {
+            "binary" : 20,
+            "offset" : 8398796,
+            "symbol" : "-[AGXTexture initWithDevice:desc:isSuballocDisabled:]"
+          },
+          {
+            "binary" : 6,
+            "offset" : 1341580
+          },
+          {
+            "binary" : 6,
+            "offset" : 1331420
+          },
+          {
+            "binary" : 6,
+            "offset" : 1065580
+          },
+          {
+            "binary" : 6,
+            "offset" : 1232564
+          },
+          {
+            "binary" : 6,
+            "offset" : 1368956
+          },
+          {
+            "binary" : 6,
+            "offset" : 725265
+          },
+          {
+            "binary" : 6,
+            "offset" : 932401
+          },
+          {
+            "binary" : 6,
+            "offset" : 725265
+          },
+          {
+            "binary" : 34,
+            "offset" : 52933,
+            "symbol" : "completeTaskWithClosure(swift::AsyncContext*, swift::SwiftError*)"
+          }
+        ],
+        "queue" : "com.apple.root.user-initiated-qos.cooperative"
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      },
+      {
+        "crashed" : false,
+        "frames" : [
+
+        ]
+      }
+    ],
+    "time" : "2026-12-10T02:01:47Z",
+    "version" : "0.3.5-alpha (3148)"
+  },
+  "kind" : "bug",
+  "report" : "C50510B0-A351-4CD7-AB0E-F755FC5EA4A9",
+  "system" : {
+    "appVersion" : "0.3.5-alpha",
+    "build" : "3148",
+    "chip" : "Apple M4",
+    "commit" : "c1fed204c34e",
+    "configuration" : "Release",
+    "cores" : "4 performance and 6 efficiency cores",
+    "displays" : [
+      "3440 × 1440 pt at 1x, MSI MAG401QR, SDR",
+      "1920 × 1080 pt at 1x, DELL P4317Q, SDR"
+    ],
+    "gpu" : "Apple M4, 18 GB working set",
+    "locale" : "en_US",
+    "lowPowerMode" : false,
+    "macOS" : "26.6.2 (25G83)",
+    "memory" : "24 GB",
+    "model" : "Mac16,10",
+    "models" : [
+      "Depth Anything 3 (mono, large) (depth-anything-3-mono-large): not downloaded",
+      "Depth Anything V2 (small) (depth-anything-v2-small): not downloaded",
+      "FLUX.2 [klein] 4B (flux2-klein-4b-fill): not downloaded",
+      "OWLv2 (base) (owlv2-base): not downloaded",
+      "Segment Anything 2.1 (tiny) (sam2.1-tiny): not downloaded",
+      "SAM 3 (sam3): not downloaded",
+      "ViTMatte (base) (vitmatte-base): not downloaded"
+    ],
+    "thermalState" : "nominal"
+  }
+}
