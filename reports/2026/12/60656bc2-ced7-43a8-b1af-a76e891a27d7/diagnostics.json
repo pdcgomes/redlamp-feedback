@@ -1,0 +1,136 @@
+{
+  "activity" : [
+    {
+      "count" : 1,
+      "kind" : "system",
+      "text" : "Redlamp started",
+      "time" : "2026-12-15T09:16:52Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Showed a folder",
+      "time" : "2026-12-15T09:17:49Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo A: PNG, 1510 × 1336, unedited, in 0.3 s",
+      "time" : "2026-12-15T09:17:54Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 134%",
+      "time" : "2026-12-15T09:17:54Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Exposure: 0.00 → -1.00",
+      "time" : "2026-12-15T09:20:56Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Texture: 0 → +58",
+      "time" : "2026-12-15T09:21:18Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Clarity: 0 → +100",
+      "time" : "2026-12-15T09:21:23Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Dehaze: 0 → +100",
+      "time" : "2026-12-15T09:21:28Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Vibrance: 0 → +35",
+      "time" : "2026-12-15T09:21:35Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Saturation: 0 → -34",
+      "time" : "2026-12-15T09:21:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Red Hue: 0 → +1",
+      "time" : "2026-12-15T09:22:10Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Reset Red Hue: +1 → 0",
+      "time" : "2026-12-15T09:23:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "system",
+      "text" : "Not responding for 5 s",
+      "time" : "2026-12-15T09:23:15Z"
+    }
+  ],
+  "area" : "performance.freeze",
+  "captured" : "2026-12-15T09:26:59Z",
+  "format" : "app.redlamp.feedback-diagnostics",
+  "formatVersion" : 1,
+  "incident" : {
+    "binaries" : [
+
+    ],
+    "duration" : 35.253299124999998,
+    "endedSession" : true,
+    "id" : "9E593CD6-8E23-40D1-9014-EF29F25E1B93",
+    "kind" : "hang",
+    "pid" : 10334,
+    "reasons" : [
+
+    ],
+    "sources" : [
+      "watchdog"
+    ],
+    "threads" : [
+
+    ],
+    "time" : "2026-12-15T09:23:09Z",
+    "version" : "0.3.5-alpha (3148)"
+  },
+  "kind" : "bug",
+  "report" : "60656BC2-CED7-43A8-B1AF-A76E891A27D7",
+  "system" : {
+    "appVersion" : "0.3.5-alpha",
+    "build" : "3148",
+    "chip" : "Apple M5 Max",
+    "commit" : "c1fed204c34e",
+    "configuration" : "Release",
+    "cores" : "6 performance and 12 efficiency cores",
+    "displays" : [
+      "2048 × 1152 pt at 2x, Studio Display, HDR up to 2x"
+    ],
+    "gpu" : "Apple M5 Max, 52 GB working set",
+    "locale" : "en_GB",
+    "lowPowerMode" : false,
+    "macOS" : "27.0.1 (26A434)",
+    "memory" : "64 GB",
+    "model" : "Mac17,14",
+    "models" : [
+      "Depth Anything 3 (mono, large) (depth-anything-3-mono-large): not downloaded",
+      "Depth Anything V2 (small) (depth-anything-v2-small): not downloaded",
+      "FLUX.2 [klein] 4B (flux2-klein-4b-fill): not downloaded",
+      "OWLv2 (base) (owlv2-base): not downloaded",
+      "Segment Anything 2.1 (tiny) (sam2.1-tiny): not downloaded",
+      "SAM 3 (sam3): not downloaded",
+      "ViTMatte (base) (vitmatte-base): not downloaded"
+    ],
+    "thermalState" : "nominal"
+  }
+}
