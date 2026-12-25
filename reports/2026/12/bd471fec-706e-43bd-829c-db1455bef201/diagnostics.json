@@ -1,0 +1,1695 @@
+{
+  "activity" : [
+    {
+      "count" : 1,
+      "kind" : "system",
+      "text" : "Redlamp started",
+      "time" : "2026-12-25T21:20:03Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "The folder holds 88 photos",
+      "time" : "2026-12-25T21:20:12Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo A: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 2.5 s",
+      "time" : "2026-12-25T21:20:12Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 33%",
+      "time" : "2026-12-25T21:20:12Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:20:13Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo B: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:20:13Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "The folder holds 89 photos",
+      "time" : "2026-12-25T21:20:13Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 31%",
+      "time" : "2026-12-25T21:20:13Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:20:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo C: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.2 s",
+      "time" : "2026-12-25T21:20:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 28%",
+      "time" : "2026-12-25T21:20:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "The folder holds 91 photos",
+      "time" : "2026-12-25T21:20:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:20:15Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo D: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.2 s",
+      "time" : "2026-12-25T21:20:15Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:20:15Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:20:17Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo E: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:20:17Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "White Balance Selector: 2650 K → 2950 K",
+      "time" : "2026-12-25T21:20:24Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:20:26Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo D: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:20:26Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "White Balance Selector: 2650 K",
+      "time" : "2026-12-25T21:20:33Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "White Balance Selector: 2650 K → 2600 K",
+      "time" : "2026-12-25T21:20:40Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:20:42Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo E: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:20:42Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:20:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo F: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.5 s",
+      "time" : "2026-12-25T21:20:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:20:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo G: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:20:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Opened the Lens Corrections panel",
+      "time" : "2026-12-25T21:20:54Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 28%",
+      "time" : "2026-12-25T21:20:57Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Manual Distortion: 0 → -14",
+      "time" : "2026-12-25T21:20:58Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Crop & Straighten",
+      "time" : "2026-12-25T21:20:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Crop & Straighten",
+      "time" : "2026-12-25T21:20:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:20:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Angle: 0.00 → +0.40",
+      "time" : "2026-12-25T21:21:16Z"
+    },
+    {
+      "count" : 2,
+      "kind" : "edit",
+      "text" : "Crop",
+      "time" : "2026-12-25T21:21:24Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:21:30Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 34%",
+      "time" : "2026-12-25T21:21:30Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 59%",
+      "time" : "2026-12-25T21:21:34Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Crop & Straighten",
+      "time" : "2026-12-25T21:21:36Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Crop & Straighten",
+      "time" : "2026-12-25T21:21:36Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:21:36Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 64%",
+      "time" : "2026-12-25T21:21:39Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Straighten: +0.40° → +0.20°",
+      "time" : "2026-12-25T21:21:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:21:48Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 34%",
+      "time" : "2026-12-25T21:21:48Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Dehaze: 0 → +70",
+      "time" : "2026-12-25T21:21:55Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Opened the Calibration panel",
+      "time" : "2026-12-25T21:22:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Blue Primary Hue: 0 → +11",
+      "time" : "2026-12-25T21:22:21Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Blue Primary Saturation: 0 → -55",
+      "time" : "2026-12-25T21:22:27Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Remove Chromatic Aberration: 0 → 1",
+      "time" : "2026-12-25T21:22:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Clarity: 0 → +33",
+      "time" : "2026-12-25T21:22:53Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Whites: 0 → +49",
+      "time" : "2026-12-25T21:22:56Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Contrast: 0 → +45",
+      "time" : "2026-12-25T21:23:00Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:23:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo H: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:23:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:23:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:23:02Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo G: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:23:02Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 34%",
+      "time" : "2026-12-25T21:23:02Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Copy Settings…",
+      "time" : "2026-12-25T21:23:03Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:23:05Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo H: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:23:05Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:23:05Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Paste Settings",
+      "time" : "2026-12-25T21:23:06Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Paste Settings",
+      "time" : "2026-12-25T21:23:06Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:23:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo I: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:23:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Dehaze: 0 → +58",
+      "time" : "2026-12-25T21:23:19Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Whites: 0 → +65",
+      "time" : "2026-12-25T21:23:27Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Highlights: 0 → -91",
+      "time" : "2026-12-25T21:23:31Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 80%",
+      "time" : "2026-12-25T21:23:33Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Crop & Straighten",
+      "time" : "2026-12-25T21:23:36Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Crop & Straighten",
+      "time" : "2026-12-25T21:23:36Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:23:42Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:23:49Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Manual Distortion: 0 → +22",
+      "time" : "2026-12-25T21:23:54Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Masking",
+      "time" : "2026-12-25T21:24:00Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "mask",
+      "text" : "Armed: Brush",
+      "time" : "2026-12-25T21:24:02Z"
+    },
+    {
+      "count" : 10,
+      "kind" : "action",
+      "text" : "Increase Rating",
+      "time" : "2026-12-25T21:24:03Z"
+    },
+    {
+      "count" : 3,
+      "kind" : "action",
+      "text" : "Decrease Rating",
+      "time" : "2026-12-25T21:24:06Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Increase Rating",
+      "time" : "2026-12-25T21:24:07Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "mask",
+      "text" : "Selected mask “Mask 1”: Brush",
+      "time" : "2026-12-25T21:24:10Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "New Brush",
+      "time" : "2026-12-25T21:24:16Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Mask 1 Temp: 0 → +18",
+      "time" : "2026-12-25T21:24:23Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Delete Mask 1",
+      "time" : "2026-12-25T21:24:26Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Delete Selected Mask or Spot",
+      "time" : "2026-12-25T21:24:26Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Edit",
+      "time" : "2026-12-25T21:24:28Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:24:28Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Contrast: 0 → +47",
+      "time" : "2026-12-25T21:24:34Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Shadows: 0 → +67",
+      "time" : "2026-12-25T21:24:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:24:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo J: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:24:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:24:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo I: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:24:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Copy Settings…",
+      "time" : "2026-12-25T21:24:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:24:48Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo J: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:24:48Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Paste Settings",
+      "time" : "2026-12-25T21:24:49Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Paste Settings",
+      "time" : "2026-12-25T21:24:49Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:24:51Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo K: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:24:51Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Paste Settings",
+      "time" : "2026-12-25T21:24:54Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Paste Settings",
+      "time" : "2026-12-25T21:24:54Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Manual Distortion: 0 → +45",
+      "time" : "2026-12-25T21:25:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Crop & Straighten",
+      "time" : "2026-12-25T21:25:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Crop & Straighten",
+      "time" : "2026-12-25T21:25:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Angle: 0.00 → -0.36",
+      "time" : "2026-12-25T21:25:20Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:25:22Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Paste Settings",
+      "time" : "2026-12-25T21:25:28Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Healing",
+      "time" : "2026-12-25T21:25:31Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Healing mode: Heal",
+      "time" : "2026-12-25T21:25:31Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Click picks: Spot",
+      "time" : "2026-12-25T21:25:31Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Healing",
+      "time" : "2026-12-25T21:25:31Z"
+    },
+    {
+      "count" : 5,
+      "kind" : "action",
+      "text" : "Increase Rating",
+      "time" : "2026-12-25T21:25:33Z"
+    },
+    {
+      "count" : 2,
+      "kind" : "edit",
+      "text" : "Heal",
+      "time" : "2026-12-25T21:25:36Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:25:40Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Healing",
+      "time" : "2026-12-25T21:25:44Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Healing",
+      "time" : "2026-12-25T21:25:44Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Healing mode: Heal",
+      "time" : "2026-12-25T21:25:44Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Click picks: Spot",
+      "time" : "2026-12-25T21:25:44Z"
+    },
+    {
+      "count" : 4,
+      "kind" : "edit",
+      "text" : "Heal",
+      "time" : "2026-12-25T21:25:47Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:25:56Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Healing",
+      "time" : "2026-12-25T21:26:00Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Click picks: Spot",
+      "time" : "2026-12-25T21:26:00Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Healing",
+      "time" : "2026-12-25T21:26:00Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Healing mode: Heal",
+      "time" : "2026-12-25T21:26:00Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Heal",
+      "time" : "2026-12-25T21:26:02Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "tool",
+      "text" : "Tool: Edit",
+      "time" : "2026-12-25T21:26:03Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:26:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo L: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:26:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Whites: 0 → +69",
+      "time" : "2026-12-25T21:26:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Temp: 5300",
+      "time" : "2026-12-25T21:26:20Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Contrast: 0 → +40",
+      "time" : "2026-12-25T21:26:22Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Dehaze: 0 → +43",
+      "time" : "2026-12-25T21:26:27Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:26:27Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo M: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:26:27Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Opened the Transform panel",
+      "time" : "2026-12-25T21:26:36Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Upright: Full",
+      "time" : "2026-12-25T21:26:37Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 29%",
+      "time" : "2026-12-25T21:26:37Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Recipe: Classic Cuban Negative",
+      "time" : "2026-12-25T21:27:04Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Whites: -15 → -49",
+      "time" : "2026-12-25T21:27:25Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Opened the Effects panel",
+      "time" : "2026-12-25T21:27:40Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Grain Amount: 45 → 71",
+      "time" : "2026-12-25T21:27:42Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Grain Size: 50 → 70",
+      "time" : "2026-12-25T21:27:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Grain Roughness: 50 → 28",
+      "time" : "2026-12-25T21:27:44Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Closed the Transform panel",
+      "time" : "2026-12-25T21:27:57Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Opened the Detail panel",
+      "time" : "2026-12-25T21:28:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Luminance Noise Reduction: 25 → 85",
+      "time" : "2026-12-25T21:28:12Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:28:19Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo N: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:28:19Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:28:19Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:28:21Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo O: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:28:21Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:28:24Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo P: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:28:24Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:28:25Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo O: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:28:25Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:28:25Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo N: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:28:25Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Dehaze: 0 → +66",
+      "time" : "2026-12-25T21:28:37Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Highlights: 0 → -47",
+      "time" : "2026-12-25T21:28:40Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Whites: 0 → -39",
+      "time" : "2026-12-25T21:28:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Blacks: 0 → -42",
+      "time" : "2026-12-25T21:28:51Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Whites: -39 → +36",
+      "time" : "2026-12-25T21:28:53Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Clarity: 0 → +10",
+      "time" : "2026-12-25T21:28:57Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Vibrance: 0 → -1",
+      "time" : "2026-12-25T21:29:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Blue Primary Saturation: 0 → -50",
+      "time" : "2026-12-25T21:29:18Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:29:18Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo O: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:29:18Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:29:19Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo P: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:29:19Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:29:20Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo Q: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:29:20Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Recipe: Cinematic Beach Teal & Orange",
+      "time" : "2026-12-25T21:29:33Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Recipe: Bleach Bypass",
+      "time" : "2026-12-25T21:29:35Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Recipe: Canon Color Science",
+      "time" : "2026-12-25T21:29:38Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Went to history step “Recipe: Bleach Bypass”",
+      "time" : "2026-12-25T21:29:41Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Undo",
+      "time" : "2026-12-25T21:29:41Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Went to history step “Recipe: Cinematic Beach Teal & Orange”",
+      "time" : "2026-12-25T21:29:42Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Undo",
+      "time" : "2026-12-25T21:29:42Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Went to history step “Import”",
+      "time" : "2026-12-25T21:29:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Undo",
+      "time" : "2026-12-25T21:29:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Recipe: Canon Color Science",
+      "time" : "2026-12-25T21:29:47Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Closed the Calibration panel",
+      "time" : "2026-12-25T21:29:59Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Highlights: -12 → -63",
+      "time" : "2026-12-25T21:30:10Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Whites: 0 → +61",
+      "time" : "2026-12-25T21:30:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Luminance Noise Reduction: 0 → 78",
+      "time" : "2026-12-25T21:30:20Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Bloom Amount: 0 → 56",
+      "time" : "2026-12-25T21:30:31Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Bloom Size: 50 → 30",
+      "time" : "2026-12-25T21:30:35Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "panel",
+      "text" : "Opened the Border panel",
+      "time" : "2026-12-25T21:30:43Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Border: Plain",
+      "time" : "2026-12-25T21:30:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 25%",
+      "time" : "2026-12-25T21:30:47Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 26%",
+      "time" : "2026-12-25T21:30:53Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Border Size: 4.0 → 2.5",
+      "time" : "2026-12-25T21:30:57Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo P: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:31:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:31:01Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:02Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo O: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:31:02Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:05Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo N: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:06Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:07Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo M: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:07Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 29%",
+      "time" : "2026-12-25T21:31:07Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:31:07Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo N: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:31:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:31:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo O: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:31:09Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Move to Trash",
+      "time" : "2026-12-25T21:31:13Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "The folder holds 90 photos",
+      "time" : "2026-12-25T21:31:13Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo P: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.1 s",
+      "time" : "2026-12-25T21:31:13Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Move 1 Photo to the Trash",
+      "time" : "2026-12-25T21:31:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:31:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo Q: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 26%",
+      "time" : "2026-12-25T21:31:15Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:15Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo P: NEF, Nikon Z 8, 8280 × 5520, unedited, in 0.0 s",
+      "time" : "2026-12-25T21:31:15Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:31:16Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:18Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo N: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:18Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Curve Highlights: 0 → +1",
+      "time" : "2026-12-25T21:31:35Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Curve Lights: 0 → -27",
+      "time" : "2026-12-25T21:31:39Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Curve Darks: 0 → -37",
+      "time" : "2026-12-25T21:31:44Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo M: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 29%",
+      "time" : "2026-12-25T21:31:45Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo L: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "Zoom: 27%",
+      "time" : "2026-12-25T21:31:46Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:47Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo K: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:47Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:48Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo J: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:48Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:31:49Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo I: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 0.0 s",
+      "time" : "2026-12-25T21:31:49Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Undo Move 1 Photo to the Trash",
+      "time" : "2026-12-25T21:32:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Undo",
+      "time" : "2026-12-25T21:32:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "view",
+      "text" : "The folder holds 91 photos",
+      "time" : "2026-12-25T21:32:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Photo O (NEF) didn't open",
+      "time" : "2026-12-25T21:32:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "error",
+      "text" : "Couldn't open the photo: The file “Photo O” couldn’t be opened because there is no such file.",
+      "time" : "2026-12-25T21:32:08Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "action",
+      "text" : "Next Photo",
+      "time" : "2026-12-25T21:32:10Z"
+    },
+    {
+      "count" : 7,
+      "kind" : "action",
+      "text" : "Previous Photo",
+      "time" : "2026-12-25T21:32:11Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "photo",
+      "text" : "Opened Photo I: NEF, Nikon Z 8, 8280 × 5520, with an edit, in 1.4 s",
+      "time" : "2026-12-25T21:32:15Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Recipe: Selenium",
+      "time" : "2026-12-25T21:32:50Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Curve Shadows: 0 → +18",
+      "time" : "2026-12-25T21:32:58Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Curve Darks: 0 → +6",
+      "time" : "2026-12-25T21:33:00Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Blacks: 0 → +63",
+      "time" : "2026-12-25T21:33:07Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Shadows: 0 → +60",
+      "time" : "2026-12-25T21:33:10Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Contrast: +20 → +34",
+      "time" : "2026-12-25T21:33:12Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "edit",
+      "text" : "Highlights: 0 → -47",
+      "time" : "2026-12-25T21:33:14Z"
+    },
+    {
+      "count" : 1,
+      "kind" : "system",
+      "text" : "Memory pressure: warning",
+      "time" : "2026-12-25T21:36:06Z"
+    }
+  ],
+  "area" : "develop.lens-corrections",
+  "captured" : "2026-12-25T21:38:26Z",
+  "edit" : {
+    "baseLook" : "Redlamp Color (100)",
+    "masks" : [
+
+    ],
+    "pointCurve" : false,
+    "processVersion" : 21,
+    "recipe" : "Selenium (100)",
+    "settings" : [
+      {
+        "panel" : "Basic",
+        "values" : [
+          "Contrast +34",
+          "Highlights -47",
+          "Shadows +60",
+          "Blacks +63",
+          "Dehaze +58"
+        ]
+      },
+      {
+        "panel" : "Tone Curve",
+        "values" : [
+          "Curve Darks +6",
+          "Curve Shadows +18"
+        ]
+      },
+      {
+        "panel" : "Color Grading",
+        "values" : [
+          "Shadows Hue 265",
+          "Shadows Saturation 18",
+          "Highlights Hue 40",
+          "Highlights Saturation 10"
+        ]
+      },
+      {
+        "panel" : "Lens Corrections",
+        "values" : [
+          "Manual Distortion +22"
+        ]
+      }
+    ],
+    "snapshots" : 0,
+    "spots" : 0,
+    "treatment" : "B&W",
+    "whiteBalance" : "As Shot"
+  },
+  "format" : "app.redlamp.feedback-diagnostics",
+  "formatVersion" : 1,
+  "history" : [
+    "Opened",
+    "Recipe: Selenium",
+    "Curve Shadows: 0 → +18",
+    "Curve Darks: 0 → +6",
+    "Blacks: 0 → +63",
+    "Shadows: 0 → +60",
+    "Contrast: +20 → +34",
+    "Highlights: 0 → -47"
+  ],
+  "historyIndex" : 7,
+  "kind" : "question",
+  "log" : [
+
+  ],
+  "messages" : [
+
+  ],
+  "photo" : {
+    "alias" : "Photo I",
+    "asShotWhiteBalance" : "5333 K, tint 13",
+    "camera" : "Nikon Z 8",
+    "exposure" : "ISO 1000, 24 mm, ƒ/14.0, 1/2000 s",
+    "fileName" : "Photo I",
+    "format" : "NEF (raw, Bayer RGGB)",
+    "lens" : "NIKKOR Z 24-120mm f/4 S",
+    "size" : "8280 × 5520 (45.7 MP)",
+    "volume" : "exfat, external"
+  },
+  "report" : "BD471FEC-706E-43BD-829C-DB1455BEF201",
+  "sidecar" : {
+    "format" : "app.redlamp.edit",
+    "modified" : "2026-12-25T21:38:26Z",
+    "recipe" : {
+      "appliedRecipe" : {
+        "amount" : 100,
+        "id" : "redlamp/bw/selenium",
+        "name" : "Selenium",
+        "version" : 1
+      },
+      "baseLook" : {
+        "amount" : 100,
+        "id" : "redlamp/base/color",
+        "name" : "Redlamp Color",
+        "version" : 1
+      },
+      "exposureAnchor" : {
+        "camera" : "Nikon Z 8",
+        "source" : "estimated",
+        "stops" : 1.1200000000000001
+      },
+      "processVersion" : 21,
+      "treatment" : "blackAndWhite",
+      "values" : {
+        "basic.blacks" : 63,
+        "basic.contrast" : 34,
+        "basic.dehaze" : 58,
+        "basic.highlights" : -47,
+        "basic.shadows" : 60,
+        "grading.highlights.hue" : 40,
+        "grading.highlights.saturation" : 10,
+        "grading.shadows.hue" : 265,
+        "grading.shadows.saturation" : 18,
+        "lens.distortion" : 22,
+        "toneCurve.darks" : 6,
+        "toneCurve.shadows" : 18,
+        "wb.temperature" : 5333.7049613054778,
+        "wb.tint" : 13.47421574963483
+      },
+      "version" : 3,
+      "whiteBalance" : "asShot"
+    },
+    "snapshots" : [
+
+    ]
+  },
+  "state" : {
+    "focusedSlider" : "Highlights",
+    "folderPhotos" : 91,
+    "hidden" : [
+
+    ],
+    "panels" : [
+      "Basic",
+      "Tone Curve",
+      "Color Mixer",
+      "Detail",
+      "Lens Corrections",
+      "Effects",
+      "Border"
+    ],
+    "selectedPhotos" : 1,
+    "tool" : "Edit",
+    "zoom" : "27%"
+  },
+  "system" : {
+    "appVersion" : "0.3.5-alpha",
+    "build" : "3148",
+    "chip" : "Apple M2 Pro",
+    "commit" : "c1fed204c34e",
+    "configuration" : "Release",
+    "cores" : "8 performance and 4 efficiency cores",
+    "displays" : [
+      "1728 × 1117 pt at 2x, Color LCD, HDR up to 16x"
+    ],
+    "gpu" : "Apple M2 Pro, 12 GB working set",
+    "locale" : "en_US",
+    "lowPowerMode" : false,
+    "macOS" : "27.3.1 (26C91)",
+    "memory" : "16 GB",
+    "model" : "Mac14,10",
+    "models" : [
+      "Depth Anything 3 (mono, large) (depth-anything-3-mono-large): not downloaded",
+      "Depth Anything V2 (small) (depth-anything-v2-small): ready",
+      "FLUX.2 [klein] 4B (flux2-klein-4b-fill): not downloaded",
+      "OWLv2 (base) (owlv2-base): not downloaded",
+      "Segment Anything 2.1 (tiny) (sam2.1-tiny): ready",
+      "SAM 3 (sam3): not downloaded",
+      "ViTMatte (base) (vitmatte-base): not downloaded"
+    ],
+    "thermalState" : "nominal"
+  }
+}
