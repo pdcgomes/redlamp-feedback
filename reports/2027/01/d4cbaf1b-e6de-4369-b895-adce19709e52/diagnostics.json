@@ -1,0 +1,121 @@
+{
+  "activity" : [
+    {
+      "count" : 1,
+      "kind" : "system",
+      "text" : "Redlamp started",
+      "time" : "2027-01-01T18:20:22Z"
+    }
+  ],
+  "area" : "raw.unsupported",
+  "captured" : "2027-01-01T18:20:31Z",
+  "format" : "app.redlamp.feedback-diagnostics",
+  "formatVersion" : 1,
+  "kind" : "idea",
+  "log" : [
+    "02:50:22 notice lens-profiles: SONY (Venus Optics 60mm f2.8 2X Ultra-Macro Lens) - RAW.lcp: Adobe (Laowa 60mm f2.8 2X Ultra-Macro Lens, SONY): no focal length",
+    "02:50:22 notice lens-profiles: SONY (Venus Optics Laowa 10mm F4 Cookie) - RAW.lcp: Adobe (Laowa 10mm F4 Cookie, SONY): no focal length",
+    "02:50:22 notice lens-profiles: SONY (Venus Optics Laowa 15mm F2 Zero-D) - RAW.lcp: Adobe (Laowa 15mm F2 Zero-D, SONY): no focal length",
+    "02:50:22 notice lens-profiles: SONY (Venus Optics Laowa Argus 33mm f0.95 CF APO) - RAW.lcp: Adobe (Laowa Argus 33mm f0.95 CF APO, SONY): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 28mm f1.9 Ultron Aspherical) - RAW.lcp: Adobe (Voigtlander LTM 28mm f/1.9 Ultron Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 28mm f3.5 Color Skopar) - RAW.lcp: Adobe (Voigtlander LTM 28mm f/3.5 Color Skopar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 35mm f1.7 Ultron Aspherical) - RAW.lcp: Adobe (Voigtlander LTM 35mm f/1.7 Ultron Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 50mm f2 Heliar) - RAW.lcp: Adobe (Voigtlander LTM 50mm f/2 Heliar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 50mm f2.5 Color Skopar) - RAW.lcp: Adobe (Voigtlander LTM 50mm f/2.5 Color Skopar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 50mm f3.5 Heliar) - RAW.lcp: Adobe (Voigtlander LTM 50mm f/3.5 Heliar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 75mm f2.5 Color Heliar) - RAW.lcp: Adobe (Voigtlander LTM 75mm f/2.5 Color Heliar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander LTM 90mm f3.5 APO Lanthar) - RAW.lcp: Adobe (Voigtlander LTM 90mm f/3.5 APO Lanthar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 12mm f5.6 Ultra Wide Heliar Aspherical) - RAW.lcp: Adobe (Voigtlander VM 12mm f/5.6 Ultra Wide Heliar Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 15mm f4.5 Super Wide Heliar II Aspherical) - RAW.lcp: Adobe (Voigtlander VM 15mm f/4.5 Super Wide Heliar II Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 15mm f4.5 Super Wide Heliar III Aspherical) - RAW.lcp: Adobe (Voigtlander VM 15mm f/4.5 Super Wide Heliar III Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 21mm f1.4 Nokton Aspherical) - RAW.lcp: Adobe (Voigtlander VM 21mm f/1.4 Nokton Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 21mm f1.8 Ultron Aspherical) - RAW.lcp: Adobe (Voigtlander VM 21mm f/1.8 Ultron Aspherical) at 21 mm: no aperture",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 21mm f3.5 Color Skopar Aspherical) - RAW.lcp: Adobe (Voigtlander VM 21mm f/3.5 Color Skopar Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 21mm f4 Color Skopar) - RAW.lcp: Adobe (Voigtlander VM 21mm f/4 Color Skopar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 25mm f4 Color Skopar) - RAW.lcp: Adobe (Voigtlander VM 25mm f/4 Color Skopar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 28mm f2 Ultron) - RAW.lcp: Adobe (Voigtlander VM 28mm f/2 Ultron): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 35mm f1.2 Nokton II Aspherical) - RAW.lcp: Adobe (Voigtlander VM 35mm f/1.2 Nokton II Aspherical) at 35 mm: no aperture",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 35mm f1.4 Nokton Classic) - RAW.lcp: Adobe (Voigtlander VM 35mm f/1.4 Nokton Classic) at 35 mm: no aperture",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 35mm f1.7 Ultron) - RAW.lcp: Adobe (Voigtlander VM 35mm f/1.7 Ultron): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 35mm f2 Ultron Aspherical) - RAW.lcp: Adobe (Voigtlander VM 35mm f/2 Ultron Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 35mm f2.5 Color Skopar) - RAW.lcp: Adobe (Voigtlander VM 35mm f/2.5 Color Skopar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 40mm f1.2 Nokton Aspherical) - RAW.lcp: Adobe (Voigtlander VM 40mm f/1.2 Nokton Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 40mm f1.4 Nokton Classic) - RAW.lcp: Adobe (Voigtlander VM 40mm f/1.4 Nokton Classic): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 40mm f2.8 Heliar) - RAW.lcp: Adobe (Voigtlander VM 40mm f/2.8 Heliar): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 50mm f1.1 Nokton) - RAW.lcp: Adobe (Voigtlander VM 50mm f/1.1 Nokton) at 50 mm: no aperture",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 50mm f1.2 Nokton Aspherical) - RAW.lcp: Adobe (Voigtlander VM 50mm f/1.2 Nokton Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 50mm f1.5 Nokton Aspherical II MC) - RAW.lcp: Adobe (Voigtlander VM 50mm f/1.5 Nokton Aspherical II MC): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 50mm f1.5 Nokton Aspherical II SC) - RAW.lcp: Adobe (Voigtlander VM 50mm f/1.5 Nokton Aspherical II SC): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 50mm f1.5 Nokton) - RAW.lcp: Adobe (Voigtlander VM 50mm f/1.5 Nokton) at 50 mm: no aperture",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 75mm f1.5 Nokton Aspherical) - RAW.lcp: Adobe (Voigtlander VM 75mm f/1.5 Nokton Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM 75mm f1.8 Heliar) - RAW.lcp: Adobe (Voigtlander VM 75mm f/1.8 Heliar) at 75 mm: no aperture",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM APO-LANTHAR 35mm F2 Aspherical) - RAW.lcp: Adobe (Voigtlander VM APO-LANTHAR 35mm F2 Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Voigtlander VM APO-LANTHAR 50mm F2 Aspherical) - RAW.lcp: Adobe (Voigtlander VM APO-LANTHAR 50mm F2 Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: MFT (Voigtlander MFT 10.5mm f0.95 Nokton Aspherical) - RAW.lcp: Adobe (Voigtlander MFT 10.5mm f/0.95 Nokton Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: MFT (Voigtlander MFT 17.5mm f0.95 Nokton Aspherical) - RAW.lcp: Adobe (Voigtlander MFT 17.5mm f/0.95 Nokton Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: MFT (Voigtlander MFT 25mm f0.95 Nokton) - RAW.lcp: Adobe (Voigtlander MFT 25mm f/0.95 Nokton): no focal length",
+    "02:50:22 notice lens-profiles: MFT (Voigtlander MFT 29mm f0.8 Super Nokton Aspherical) - RAW.lcp: Adobe (Voigtlander MFT 29mm f/0.8 Super Nokton Aspherical): no focal length",
+    "02:50:22 notice lens-profiles: MFT (Voigtlander MFT 42.5mm f0.95 Nokton) - RAW.lcp: Adobe (Voigtlander MFT 42.5mm f/0.95 Nokton): no focal length",
+    "02:50:22 notice lens-profiles: MFT (Voigtlander MFT 60mm f0.95 Nokton) - RAW.lcp: Adobe (Voigtlander MFT 60mm f/0.95 Nokton): no focal length",
+    "02:50:22 notice lens-profiles: Fujifilm (ZY Optics Mitakon Speedmaster 35mm f0.95 Mark II) - RAW.lcp: Adobe (ZY Optics Mitakon Speedmaster 35mm f/0.95 Mark II, Fujifilm) at 35 mm: no aperture",
+    "02:50:22 notice lens-profiles: SONY (Mitakon SpeedMaster 85mm f1.2) - RAW.lcp: Adobe (ZY Optics Mitakon SpeedMaster 85mm f/1.2): no focal length",
+    "02:50:22 notice lens-profiles: SONY (ZY Optics Mitakon 35mm f_0.95) - RAW.lcp: Adobe (ZY Optics Mitakon 35mm f/0.95, SONY): no focal length",
+    "02:50:22 notice lens-profiles: ZY Optics Mitakon Speedmaster 50mm f0.95 Pro - RAW.lcp: Adobe (ZY Optics Mitakon Speedmaster 50mm f/0.95 Pro, SONY): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Biogon 2.8_21 ZM) - RAW.lcp: Adobe (Zeiss Biogon T* 2,8/21 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Biogon T 2.8_25 ZM) - RAW.lcp: Adobe (Zeiss Biogon T* 2,8/25 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Biogon T 2.8_28 ZM) - RAW.lcp: Adobe (Zeiss Biogon T* 2,8/28 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Biogon T 2_35 ZM) - RAW.lcp: Adobe (Zeiss Biogon T* 2/35 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss C Biogon T 2.8_35 ZM) - RAW.lcp: Adobe (Zeiss C Biogon T* 2,8/35 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss C Biogon T 4.5_21 ZM) - RAW.lcp: Adobe (Zeiss C Biogon T* 4,5/21 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss C Sonnar T 1.5_50 ZM) - RAW.lcp: Adobe (Zeiss C Sonnar T* 1,5/50 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Distagon T 1.4_35 ZM) - RAW.lcp: Adobe (Zeiss Distagon T* 1,4/35 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Distagon T 2.8_15 ZM) - RAW.lcp: Adobe (Zeiss Distagon T* 2,8/15 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Distagon T 4_18 ZM) - RAW.lcp: Adobe (Zeiss Distagon T* 4/18 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Planar T 2_50 ZM) - RAW.lcp: Adobe (Zeiss Planar T* 2/50 ZM): no focal length",
+    "02:50:22 notice lens-profiles: Leica Camera AG (Zeiss Tele-Tessar T 4_85 ZM) - RAW.lcp: Adobe (Zeiss Tele-Tessar T* 4/85 ZM): no focal length"
+  ],
+  "messages" : [
+
+  ],
+  "report" : "D4CBAF1B-E6DE-4369-B895-ADCE19709E52",
+  "state" : {
+    "hidden" : [
+
+    ],
+    "panels" : [
+      "Basic",
+      "Tone Curve",
+      "Color Mixer"
+    ],
+    "selectedPhotos" : 0,
+    "tool" : "Edit",
+    "zoom" : "100%"
+  },
+  "system" : {
+    "appVersion" : "0.3.5-alpha",
+    "build" : "3148",
+    "chip" : "Apple M4",
+    "commit" : "c1fed204c34e",
+    "configuration" : "Release",
+    "cores" : "4 performance and 6 efficiency cores",
+    "displays" : [
+      "2048 × 1152 pt at 1x, SW272Q_Cal3_L50_6000K_AdobeRGB_G220_K50_20260209_2, SDR"
+    ],
+    "gpu" : "Apple M4, 25 GB working set",
+    "locale" : "en_CA",
+    "lowPowerMode" : false,
+    "macOS" : "27.3.1 (26C91)",
+    "memory" : "32 GB",
+    "model" : "Mac16,10",
+    "models" : [
+      "Depth Anything 3 (mono, large) (depth-anything-3-mono-large): not downloaded",
+      "Depth Anything V2 (small) (depth-anything-v2-small): not downloaded",
+      "FLUX.2 [klein] 4B (flux2-klein-4b-fill): not downloaded",
+      "OWLv2 (base) (owlv2-base): not downloaded",
+      "Segment Anything 2.1 (tiny) (sam2.1-tiny): not downloaded",
+      "SAM 3 (sam3): not downloaded",
+      "ViTMatte (base) (vitmatte-base): not downloaded"
+    ],
+    "thermalState" : "nominal"
+  }
+}
